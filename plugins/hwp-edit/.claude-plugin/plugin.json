@@ -1,0 +1,1 @@
+{ "name": "hwp-edit", "description": "한글 문서(.hwp·.hwpx)를 서식 그대로 읽고 고칩니다.", "version": "1.0.0", "author": { "name": "FishKim" }, "license": "MIT" }

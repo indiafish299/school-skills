@@ -1,0 +1,19 @@
+{
+  "name": "school-skills",
+  "owner": { "name": "FishKim" },
+  "metadata": { "description": "학교 선생님용 클로드 스킬 모음 (한글 문서 고치기, IB 수행평가 설계)", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "hwp-edit",
+      "source": "./plugins/hwp-edit",
+      "description": "한글 문서(.hwp·.hwpx)를 서식 그대로 읽고 고칩니다. 오탈자, 날짜·이름·표 칸 채우기.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ib-myp-assessment",
+      "source": "./plugins/ib-myp-assessment",
+      "description": "IB MYP 방식 수행평가 설계: 단원 설계, GRASPS 과제, 기준 채점표, 계획서 요약.",
+      "version": "1.0.0"
+    }
+  ]
+}
